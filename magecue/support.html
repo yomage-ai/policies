@@ -5,181 +5,238 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>小熊提词器 - 技术支持</title>
     <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
         body {
-            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
-            line-height: 1.6;
-            max-width: 800px;
-            margin: 0 auto;
-            padding: 20px;
-            color: #333;
-        }
-        .header {
-            text-align: center;
-            margin-bottom: 40px;
-            padding: 20px 0;
-            border-bottom: 2px solid #007AFF;
-        }
-        .header h1 {
-            color: #007AFF;
-            margin-bottom: 10px;
-        }
-        .section {
-            margin-bottom: 30px;
-        }
-        .section h2 {
-            color: #333;
-            border-bottom: 1px solid #eee;
-            padding-bottom: 10px;
-        }
-        .faq-item {
-            margin-bottom: 20px;
-        }
-        .faq-question {
-            font-weight: bold;
-            color: #007AFF;
-            margin-bottom: 5px;
-        }
-        .contact-info {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif;
+            line-height: 1.65;
+            color: #1d1d1f;
             background-color: #f8f9fa;
             padding: 20px;
-            border-radius: 8px;
-            margin-top: 30px;
         }
-        .features {
-            background-color: #f0f8ff;
-            padding: 20px;
-            border-radius: 8px;
-            margin-bottom: 30px;
+
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+            background: #ffffff;
+            border-radius: 12px;
+            box-shadow: 0 2px 20px rgba(0, 0, 0, 0.08);
+            padding: 40px;
         }
-        .features ul {
-            margin: 10px 0;
-            padding-left: 20px;
-        }
-        .social-links {
+
+        .header {
             text-align: center;
-            margin-top: 30px;
+            margin-bottom: 36px;
+            padding-bottom: 24px;
+            border-bottom: 1px solid #e5e5e7;
         }
-        .social-links a {
-            color: #007AFF;
+
+        h1 {
+            color: #1d1d1f;
+            font-size: 2.2em;
+            font-weight: 700;
+            margin-bottom: 8px;
+        }
+
+        .subtitle {
+            color: #6e6e73;
+            font-size: 1em;
+        }
+
+        h2 {
+            color: #1d1d1f;
+            font-size: 1.35em;
+            font-weight: 600;
+            margin: 30px 0 14px 0;
+            border-left: 4px solid #e08b22;
+            padding-left: 14px;
+        }
+
+        h3 {
+            color: #1d1d1f;
+            font-size: 1.05em;
+            font-weight: 600;
+            margin: 18px 0 8px 0;
+        }
+
+        p {
+            margin-bottom: 10px;
+            color: #333;
+        }
+
+        ul {
+            margin: 12px 0;
+            padding-left: 0;
+            list-style: none;
+        }
+
+        li {
+            margin-bottom: 8px;
+            padding-left: 18px;
+            position: relative;
+            color: #333;
+        }
+
+        li:before {
+            content: "•";
+            color: #e08b22;
+            font-weight: bold;
+            position: absolute;
+            left: 0;
+        }
+
+        .section {
+            margin-bottom: 28px;
+        }
+
+        .card {
+            background: #faf8f5;
+            border: 1px solid #efe7dc;
+            padding: 20px 22px;
+            border-radius: 10px;
+            margin: 16px 0;
+        }
+
+        .faq-item {
+            margin-bottom: 18px;
+        }
+
+        .faq-question {
+            font-weight: 600;
+            color: #1d1d1f;
+            margin-bottom: 4px;
+        }
+
+        .links {
+            text-align: center;
+            margin-top: 28px;
+        }
+
+        .links a {
+            color: #c46f0e;
             text-decoration: none;
             margin: 0 10px;
+            font-weight: 500;
+        }
+
+        .links a:hover {
+            text-decoration: underline;
+        }
+
+        .footer {
+            text-align: center;
+            margin-top: 32px;
+            padding-top: 24px;
+            border-top: 1px solid #e5e5e7;
+            color: #6e6e73;
+            font-size: 0.9em;
+        }
+
+        @media (max-width: 768px) {
+            body {
+                padding: 10px;
+            }
+
+            .container {
+                padding: 22px;
+            }
+
+            h1 {
+                font-size: 1.8em;
+            }
         }
     </style>
 </head>
 <body>
-    <div class="header">
-        <h1>🎬 小熊提词器</h1>
-        <p>专为内容创作者打造的免费录制神器</p>
-    </div>
-
-    <div class="section features">
-        <h2>✨ 主要功能</h2>
-        <ul>
-            <li>📱 录制+提词一体化，边看稿边拍摄</li>
-            <li>🎯 可拖拽缩放的智能提词窗口</li>
-            <li>🔄 横竖屏自动适配</li>
-            <li>⚡ 匀速滚动，可调速度和延迟</li>
-            <li>🎨 字体大小、颜色、透明度全面自定义</li>
-            <li>📝 本地文稿管理，支持多种导入方式</li>
-            <li>💯 完全免费，无广告</li>
-        </ul>
-    </div>
-
-    <div class="section">
-        <h2>📖 使用指南</h2>
-        
-        <h3>1. 创建文稿</h3>
-        <p>• 在首页点击"+"按钮创建新文稿<br>
-        • 输入标题和内容，支持从备忘录、剪贴板导入<br>
-        • 自动计算字数和预计时长</p>
-        
-        <h3>2. 开始录制</h3>
-        <p>• 选择文稿后进入录制界面<br>
-        • 调整提词器窗口位置和大小<br>
-        • 点击录制按钮开始拍摄</p>
-        
-        <h3>3. 自定义设置</h3>
-        <p>• 在首页或录制页面点击设置图标<br>
-        • 调整字体大小、颜色、滚动速度等<br>
-        • 设置延迟时间和阅读提示线</p>
-    </div>
-
-    <div class="section">
-        <h2>❓ 常见问题</h2>
-        
-        <div class="faq-item">
-            <div class="faq-question">Q: 为什么提词器窗口拖不动？</div>
-            <div>A: 请确保按住窗口底部的拖动图标（四向箭头）进行拖拽，不要点击其他区域。</div>
+    <div class="container">
+        <div class="header">
+            <h1>小熊提词器 · 技术支持</h1>
+            <p class="subtitle">无广告、免登录的创作者提词与拍摄工具</p>
         </div>
-        
-        <div class="faq-item">
-            <div class="faq-question">Q: 如何调整提词器窗口大小？</div>
-            <div>A: 按住窗口底部右侧的缩放图标，向外拖动可放大，向内拖动可缩小。</div>
-        </div>
-        
-        <div class="faq-item">
-            <div class="faq-question">Q: 提词器不滚动怎么办？</div>
-            <div>A: 确保在设置中配置了合适的滚动速度，并且点击录制按钮后等待设定的延迟时间。</div>
-        </div>
-        
-        <div class="faq-item">
-            <div class="faq-question">Q: 录制的视频保存在哪里？</div>
-            <div>A: 录制完成后视频会自动保存到系统相册中，您可以在"照片"App中查看。</div>
-        </div>
-        
-        <div class="faq-item">
-            <div class="faq-question">Q: 支持横屏录制吗？</div>
-            <div>A: 支持！App会自动检测设备方向，横竖屏都能正常使用。</div>
-        </div>
-        
-        <div class="faq-item">
-            <div class="faq-question">Q: 数据安全吗？</div>
-            <div>A: 完全安全！所有文稿和设置都存储在您的设备本地，不会上传到任何服务器。</div>
-        </div>
-    </div>
 
-    <div class="section">
-        <h2>🔧 故障排除</h2>
-        
-        <h3>相机无法打开</h3>
-        <p>请检查是否已授权相机和麦克风权限：<br>
-        设置 → 隐私与安全性 → 相机/麦克风 → 小熊提词器</p>
-        
-        <h3>无法保存视频</h3>
-        <p>请检查是否已授权照片访问权限：<br>
-        设置 → 隐私与安全性 → 照片 → 小熊提词器</p>
-        
-        <h3>App崩溃或卡顿</h3>
-        <p>• 重启App<br>
-        • 重启设备<br>
-        • 确保iOS系统版本在14.0以上<br>
-        • 清理设备存储空间</p>
-    </div>
+        <div class="section card">
+            <h2>主要功能</h2>
+            <ul>
+                <li><strong>AI 智能跟读（永久免费）</strong>：端侧本地语音识别，说话到哪滚到哪、停顿即停，当前行高亮，录音不保存、不上传</li>
+                <li><strong>App 内拍摄提词（永久免费）</strong>：边看滚动文稿边录制，支持前后镜头切换、自由拖放缩放提词窗与录制中断自动恢复</li>
+                <li><strong>电脑扫码传稿（永久免费）</strong>：电脑浏览器输入长稿，扫码直达手机，保存确认后即刻清理中转副本</li>
+                <li><strong>本地文稿管理（永久免费）</strong>：支持剪贴板粘贴、TXT 导入、搜索排序、字数统计与预计时长估算</li>
+                <li><strong>跨 App 悬浮提词（Pro，免费用户可体验 2 次）</strong>：基于系统画中画悬浮窗，可在系统相机与主流拍摄、直播 App 上方同步提词，支持窗口比例与文字区域自定义</li>
+                <li><strong>独立全屏提词板（Pro）</strong>：纯黑高对比大字提词，支持竖屏匀速/AI 跟读、横屏单行跑马灯、多色自定义、水平/垂直镜像与循环播放</li>
+            </ul>
+        </div>
 
-    <div class="section">
-        <h2>📱 系统要求</h2>
-        <p>• iOS 14.0 或更高版本<br>
-        • 兼容 iPhone 和 iPad<br>
-        • 需要相机和麦克风权限</p>
-    </div>
+        <div class="section">
+            <h2>使用指南</h2>
+            <h3>1. 创建或导入文稿</h3>
+            <p>在首页点击「+ 新建文稿」直接输入或粘贴内容，也可点击「电脑传稿」扫码从电脑浏览器发送长稿，或导入 TXT 文件。</p>
 
-    <div class="contact-info">
-        <h2>📞 联系我们</h2>
-        <p>如果您遇到其他问题或有功能建议，请通过以下方式联系我们：</p>
-        <p>📧 xiaoxiong@yomage.com</p>
-        <p>🎵 抖音：@小熊的AI创业记</p>
-        <p>⏰ 回复时间：1-2个工作日</p>
-    </div>
+            <h3>2. 开始 App 内拍摄或悬浮提词</h3>
+            <p>在首页每篇文稿右侧点击「拍摄」进入 App 内录制，或点击「悬浮」开启跨 App 画中画提词（免费用户可体验 2 次）。进入文稿编辑页后也可切换「全屏提词板」。</p>
 
-    <div class="social-links">
-        <h3>🌟 关注我们</h3>
-        <p>在抖音搜索"小熊的AI创业记"，获取更多AI工具和创业分享！</p>
-        <a href="privacy-policy.html">隐私政策</a> |
-        <a href="terms-of-service.html">使用条款</a>
-    </div>
+            <h3>3. 调整提词样式</h3>
+            <p>在设置页或全屏提词板中，可自由切换 AI 智能跟读 / 匀速模式，调节字号、行距、语速、文字与背景颜色、透明度、倒计时及镜像模式。</p>
+        </div>
 
-    <div style="text-align: center; margin-top: 40px; padding-top: 20px; border-top: 1px solid #eee; color: #666;">
-        <p>© 2025 小熊提词器. 版权所有</p>
+        <div class="section">
+            <h2>常见问题</h2>
+
+            <div class="faq-item">
+                <div class="faq-question">Q：跨 App 悬浮提词支持免费体验吗？</div>
+                <p>A：支持。免费用户可直接体验 2 次跨 App 悬浮提词；核心基础功能（App 内拍摄、AI 智能跟读、电脑扫码传稿与文稿管理）永久免费无广告。如需无限次悬浮提词、自定义布局与全屏提词板，可升级小熊提词器 Pro。</p>
+            </div>
+
+            <div class="faq-item">
+                <div class="faq-question">Q：换机或重装后如何恢复 Pro 会员？</div>
+                <p>A：确保登录同一 Apple 账户，在「关于」页或 Pro 会员页点击「恢复购买」即可同步已购权益。订阅管理与取消可在「系统设置 › Apple 账户 › 订阅」中操作。</p>
+            </div>
+
+            <div class="faq-item">
+                <div class="faq-question">Q：AI 智能跟读会上传我的声音吗？</div>
+                <p>A：不会。AI 智能跟读在设备本地进行语音识别以同步滚词进度，录音不保存、不上传。</p>
+            </div>
+
+            <div class="faq-item">
+                <div class="faq-question">Q：文稿和视频保存在哪里？</div>
+                <p>A：文稿与提词设置默认保存在设备本地，拍摄的视频保存到系统相册。使用电脑传稿时，仅临时加密中转您选择发送的文稿，手机保存确认后即删除中转副本。详情请参阅隐私政策。</p>
+            </div>
+
+            <div class="faq-item">
+                <div class="faq-question">Q：相机、麦克风、语音识别或相册无法使用时怎么办？</div>
+                <p>A：请前往「系统设置 › 隐私与安全性」，确认已为「小熊提词器」开启对应权限；也可在 App 内「关于 › 意见反馈」提交问题与截图，我们会尽快排查。</p>
+            </div>
+        </div>
+
+        <div class="section">
+            <h2>系统要求</h2>
+            <ul>
+                <li>iOS / iPadOS 15.1 或更高版本</li>
+                <li>兼容 iPhone 与 iPad（支持横竖屏）</li>
+            </ul>
+        </div>
+
+        <div class="section card">
+            <h2>联系我们</h2>
+            <p>如果您在使用中遇到问题、需要技术支持或希望行使隐私相关权利，请联系我们：</p>
+            <ul>
+                <li>邮箱：xiaoxiong@yomage.com</li>
+                <li>抖音号：@小熊的AI创业记</li>
+                <li>通常在 1–2 个工作日内回复</li>
+            </ul>
+        </div>
+
+        <div class="links">
+            <a href="privacy-policy.html">隐私政策</a> |
+            <a href="terms-of-service.html">用户协议</a>
+        </div>
+
+        <div class="footer">
+            <p>&copy; 2026 小熊提词器 - 版权所有</p>
+        </div>
     </div>
 </body>
-</html> 
+</html>
